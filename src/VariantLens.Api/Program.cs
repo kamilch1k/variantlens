@@ -73,7 +73,7 @@ internal static class SampleData
         new[]
         {
             new VariantInput("clean-layout", 70_500, 7_620, 112_000m),
-            new VariantInput("dense-copy", 69_800, 6_880, 101_500m)
+            new VariantInput("dense-copy", 69_800, 7_050, 104_500m)
         },
         new ExperimentSettings(
             Alpha: 0.05,
