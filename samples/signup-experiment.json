@@ -1,0 +1,32 @@
+{
+  "name": "pricing-page-signup",
+  "control": {
+    "name": "control",
+    "visitors": 70000,
+    "conversions": 7000,
+    "revenue": 105000
+  },
+  "variants": [
+    {
+      "name": "clean-layout",
+      "visitors": 70500,
+      "conversions": 7620,
+      "revenue": 112000
+    },
+    {
+      "name": "dense-copy",
+      "visitors": 69800,
+      "conversions": 6880,
+      "revenue": 101500
+    }
+  ],
+  "settings": {
+    "alpha": 0.05,
+    "power": 0.8,
+    "minimumDetectableLift": 0.05,
+    "looks": 1,
+    "maxLooks": 3,
+    "maxRevenueDrop": 0.03,
+    "minimumVisitorsPerArm": 1000
+  }
+}

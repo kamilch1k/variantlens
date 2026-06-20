@@ -1,0 +1,26 @@
+{
+  "name": "checkout-one-screen-flow",
+  "control": {
+    "name": "control",
+    "visitors": 40000,
+    "conversions": 4800,
+    "revenue": 88000
+  },
+  "variants": [
+    {
+      "name": "one-screen-checkout",
+      "visitors": 40200,
+      "conversions": 4250,
+      "revenue": 72000
+    }
+  ],
+  "settings": {
+    "alpha": 0.05,
+    "power": 0.8,
+    "minimumDetectableLift": 0.05,
+    "looks": 2,
+    "maxLooks": 4,
+    "maxRevenueDrop": 0.03,
+    "minimumVisitorsPerArm": 1000
+  }
+}
