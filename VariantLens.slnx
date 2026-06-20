@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/VariantLens.Core/VariantLens.Core.csproj" />
+  <Project Path="src/VariantLens.Api/VariantLens.Api.csproj" />
+  <Project Path="tests/VariantLens.Tests/VariantLens.Tests.csproj" />
+</Solution>
